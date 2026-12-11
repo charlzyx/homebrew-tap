@@ -1,0 +1,21 @@
+Sources/BarCenter/Notes/NativeResizableTableView.swift
+  s_6860f938e73618::t_3ccc7e4b1781c3 1-412
+Sources/BarCenter/Notes/NoteImagePreviewPanel.swift
+  s_6860f938e73618::t_654168d9df2579 1-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "5facce30b175ea14cd4822440c994c9819ed0927",
+  "prompts": {},
+  "sessions": {
+    "s_6860f938e73618": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5cd71ddb-a7a9-4b70-a0ad-a80767cfa44d",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
