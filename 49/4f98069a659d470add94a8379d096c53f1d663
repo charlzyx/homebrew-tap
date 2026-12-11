@@ -1,0 +1,25 @@
+Sources/BarCenterCore/Updater/AppUpdateService.swift
+  s_6860f938e73618::t_5b0c27ec156db9 215
+docs/index.html
+  s_6860f938e73618::t_cf44c4bcc984c4 31,628-660,925,948,1156-1201,1216-1218,1230,1269,1311,1327,1336,1357-1371,1375,1388,1404,1413,1434-1448,1452,1465
+scripts/build_app.sh
+  s_6860f938e73618::t_c9a03d3a9e9bb2 177
+scripts/deploy_cf.sh
+  s_6860f938e73618::t_d0f4733581f244 5,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "494f98069a659d470add94a8379d096c53f1d663",
+  "prompts": {},
+  "sessions": {
+    "s_6860f938e73618": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5cd71ddb-a7a9-4b70-a0ad-a80767cfa44d",
+        "model": "claude-opus-5-5-medium"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
