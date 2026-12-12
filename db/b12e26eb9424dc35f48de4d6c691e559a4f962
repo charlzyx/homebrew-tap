@@ -1,0 +1,51 @@
+Sources/BarCenter/AppDelegate.swift
+  s_6860f938e73618::t_d67416fdb98249 43-59,62-63,95-97,99-101,771,774,777
+Sources/BarCenter/FloatingControlPanel.swift
+  s_6860f938e73618::t_d870209d8140ce 342,346-348,350-365,368-384,387-392,494-496
+Sources/BarCenter/Notes/NativeResizableTableView.swift
+  s_6860f938e73618::t_6b87a49dbf8bba 5-11,17-19,73-387,390-391,395,403-404,408,413-414,418,434-449,452-454,460,462-463,466,468-469,474-491,503-504,509,512,517,525,539-542,545-555,561-611,613,638-796,825,828,831-833,837,841-848,850,859-860,874-939,942-943,947-949
+Sources/BarCenter/Snip/SnipAnnotationToolbar.swift
+  s_6860f938e73618::t_8a02ffeac009fb 354
+Sources/BarCenter/Snip/SnipManager.swift
+  s_6860f938e73618::t_d50e004b8a53e8 31,191,197-198,215-218,225-228,236,240,246,250,255-260,277-282,288-307
+Sources/BarCenter/Snip/SnipOCRPopover.swift
+  s_6860f938e73618::t_2ab6cb6d7929c1 16-22,213-222,228
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Clipboard.swift
+  s_6860f938e73618::t_3f6643db778952 117-152,156,223-262,281-288
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Notes.swift
+  s_6860f938e73618::t_1396035da53ec0 161-162
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Shortcuts.swift
+  s_6860f938e73618::t_d294efca56fbd9 157,166
+Sources/BarCenterCore/Clipboard/ClipboardStore.swift
+  s_6860f938e73618::t_e43c3d228cf891 33,45,57,65-66,71-74,801-890,1360
+Sources/BarCenterCore/HotKey/HotKeyCombo.swift
+  s_6860f938e73618::t_6faad91f6f9c5c 46-61
+Sources/BarCenterCore/License/ProFeaturePolicy.swift
+  s_6860f938e73618::t_49e8e3b47b6441 22,28,31,34,39-40
+Sources/BarCenterCore/Models/MenuBarModels.swift
+  s_6860f938e73618::t_4a7c28b8e09af4 12-14,45-48,320-321,327-328,331-332
+Sources/BarCenterCore/Notes/MarkdownFormattingEngine.swift
+  s_6860f938e73618::t_6dd0a38f59baee 4-69,294-297,320-326,329-333,336-380,813-835,837-1037,1039-1046,1054-1082,1085-1086,1088,1094-1096,1103-1175,1177,1189-1236,1239-1244,1246-1249,1254,1256-1272,1276-1279,1283-1287,1289,1291,1293-1294,1297-1299,1302,1306-1310,1313-1324,1326-1328,1330-1335,1338-1339,1341-1350,1354-1355,1358-1363,1366-1371,1373-1391,1394,1396-1402,1404-1409,1413-1417,1424,1430,1432-1435,1437-1446,1450-1462,1471,1473-1474,1477,1483-1487,1490,1497,1505,1510
+Sources/BarCenterCore/Notes/MarkdownTableEngine.swift
+  s_6860f938e73618::t_37adc03123c359 4-17,26-33,49-56,69-73,81-87,103-106,108-109,113-114,116,120-123,125-128,130,132-134,136-137,142-143,145-151,153-154,159-162,177,190-191,237,239,255-256,299-300,330-333,335-339,343-345,347,349,351,357-359,363-371,373-387,390,395-396,398-405
+Sources/BarCenterVerify/main.swift
+  s_6860f938e73618::t_f247cd91f425f5 1086-1095,1380,1382,1385,1387,1395-1400,1985-1986,2188-2191,2194-2301,2422,2424,2429,2436-2438,2443,2581-2801
+docs/api/update.json
+  s_6860f938e73618::t_ac4ecb5f390060 4-5,7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "dbb12e26eb9424dc35f48de4d6c691e559a4f962",
+  "prompts": {},
+  "sessions": {
+    "s_6860f938e73618": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5cd71ddb-a7a9-4b70-a0ad-a80767cfa44d",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
