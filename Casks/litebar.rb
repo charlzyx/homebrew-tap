@@ -1,10 +1,10 @@
 cask "litebar" do
   version "1.1.0"
-  sha256 "fc9d6855f0fa30b0379273dc3bc4de72a4fefcd49fb43fd278603cb880457d3c"
+  sha256 "39e60dd0a4d8876be4f6102607947f1d7f6d28fa6b789f180337453bc8acf49a"
 
   url "https://litebar.litechao.com/releases/LiteBar-v#{version}-macos.zip"
   name "LiteBar"
-  desc "Lightweight native macOS menu bar icon manager"
+  desc "Lightweight native macOS menu bar & workspace utility"
   homepage "https://litebar.litechao.com"
 
   app "LiteBar.app"
