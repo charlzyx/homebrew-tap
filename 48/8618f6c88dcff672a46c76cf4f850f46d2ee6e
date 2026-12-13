@@ -1,0 +1,61 @@
+Sources/BarCenter/AppDelegate.swift
+  s_6860f938e73618::t_25d0842270ee5b 16-17,45-53,129-130,163-165,289-291,364-369,523-526,550-825
+Sources/BarCenter/CLI/LiteBarCLI.swift
+  s_6860f938e73618::t_442897abd35e00 1-1843
+Sources/BarCenter/CenterPanelController.swift
+  s_6860f938e73618::t_f463e1b6d34f39 104,111-112,122-127,224,228-229,243-244,310-322,341-352,361-366,372,392-393,402,404-406,408-410,412,421-423,427-429,433,437,441-443,447-449,452-456,458,468-475
+Sources/BarCenter/Notes/NativeMarkdownEditorView.swift
+  s_6860f938e73618::t_ad2a3d354ef73c 153-155,166-168,341-416,1738-1741,1746,2877-2882,2934-2959,2984-3004
+Sources/BarCenter/ScreenshotExporter.swift
+  s_6860f938e73618::t_097a0ce0f3c012 3,31,70-317,425,427-434,437-462,464-487,492-518,879-907
+Sources/BarCenter/Snip/ScreenRecordingUI.swift
+  s_6860f938e73618::t_3d766b864f22e0 1-757
+Sources/BarCenter/Snip/SnipScreenCapturer.swift
+  s_6860f938e73618::t_f57ae6245040c6 138-141,197,201,259-267,278,287-357,361-362
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Clipboard.swift
+  s_6860f938e73618::t_79412889e954de 29-34
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Launcher.swift
+  s_6860f938e73618::t_fafaad32c7a171 207-220,225-228,275-310
+Sources/BarCenter/Views/ClipboardSplitView.swift
+  s_6860f938e73618::t_52b0534032ade0 99,652,666,672,684,721,740,747-758
+Sources/BarCenter/Views/ControlCenterPanelView.swift
+  s_6860f938e73618::t_abb94059b85a31 184-185,652-663
+Sources/BarCenter/Views/LauncherPanelView.swift
+  s_6860f938e73618::t_4aece6c9e8d05f 53-56,118-125,150,296-303,592-618,807-829,831,833-876,879-891,893,896,901,903-916,918-921,923-926,931,934,978-1012,1229-1352
+Sources/BarCenter/Views/SettingsDetailPagesView.swift
+  s_6860f938e73618::t_afbb525f3284da 662-687,972,975-978,1102-1151,1197-1216,1218-1219
+Sources/BarCenterCore/CLI/LiteBarIPC.swift
+  s_6860f938e73618::t_21676223265f71 1-452
+Sources/BarCenterCore/Clipboard/ClipboardStore.swift
+  s_6860f938e73618::t_26186d679818d5 858-879,884,893-896,904,913-917
+Sources/BarCenterCore/HotKey/CommandLeaderMapper.swift
+  s_6860f938e73618::t_5e6438f1ca1e8f 100-104
+Sources/BarCenterCore/Localization/AppLocalization.swift
+  s_6860f938e73618::t_9fb1a7215f372a 649-714,744-763,838-866,1109-1138,1317,1326,1329,1335
+Sources/BarCenterCore/Models/MenuBarModels.swift
+  s_6860f938e73618::t_0d391c5ec96b68 145-151,168,219,247,278,310
+Sources/BarCenterCore/Notes/QuickNotesStore.swift
+  s_6860f938e73618::t_b266ffaef7197b 407-410,430-437,440-463
+Sources/BarCenterCore/Snip/ScreenRecorderService.swift
+  s_6860f938e73618::t_54fe2d93bdb802 1-663
+Sources/BarCenterVerify/main.swift
+  s_6860f938e73618::t_8dd0888f27e28e 2,6-7,2807-3123
+docs/api/update.json
+  s_6860f938e73618::t_d5c85fdba553b3 2-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "488618f6c88dcff672a46c76cf4f850f46d2ee6e",
+  "prompts": {},
+  "sessions": {
+    "s_6860f938e73618": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5cd71ddb-a7a9-4b70-a0ad-a80767cfa44d",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
