@@ -1,0 +1,66 @@
+scripts/promo_score.mjs
+  s_fe94d916fd3395::t_0e06de05577cc4 1-48,50-70,72-86,89-107,126-166,169-223,225-228
+  s_4ea04a3525f2ba::t_0652f8786b8cd6 49,71,87-88,108-125,167-168,224
+README.md
+  s_6860f938e73618::t_dec71e52ffc475 1
+Sources/BarCenter/CLI/LiteBarCLI.swift
+  s_6860f938e73618::t_ab1fe7e2e8011e 2037
+Sources/BarCenter/CenterPanelController.swift
+  s_6860f938e73618::t_29eeee79a3bd3c 333
+Sources/BarCenter/PermissionDragHelper.swift
+  s_6860f938e73618::t_956e5f39d43578 4,57-58,94,114,129-131,143,148-150,164-180,197,258,261-264,266-267,307-309,313-322,324-326,333,336,342-344,349,353,357-358,360,363-384,391-398,401-406,416-417,426-430,436-452,455-541,546-549,551,554,557-563,565-567,574,577-578,581-585,592-623,643,648,650,654,656,658,662,664,670,676,679-680,682-683,685-686,689,691-692,697-700,704-708,712,724-726,729,734-737,739,741-770,772-782,784-787,789,791,799,808-825
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Shortcuts.swift
+  s_6860f938e73618::t_eb96148ce5276b 234-360,371-379,389,412
+Sources/BarCenter/Views/CommandLeaderView.swift
+  s_6860f938e73618::t_6dcb7d6bd4f258 154,193,233-256
+Sources/BarCenterCore/HotKey/CommandLeaderMapper.swift
+  s_6860f938e73618::t_aae72ebf9fa40e 29-41,102-124,143-146,148,151-168,171
+Sources/BarCenterCore/Localization/AppLocalization.swift
+  s_6860f938e73618::t_5633cf0d673c29 117,120,334,339-341,352-354,372-383,394,397,503,703,717,1315-1324,1863,1898-1918
+Sources/BarCenterCore/Models/MenuBarModels.swift
+  s_6860f938e73618::t_81c21b774aa9d1 178,235,269,306,346
+Sources/BarCenterVerify/main.swift
+  s_6860f938e73618::t_be5fae42ac98b3 201-202,207,1130,1135,1138-1145,1153-1156,1354-1357,2372-2384,2387,2390-2394,2605-2606,2609,3136-3140
+cloudflare-worker/src/license.js
+  s_6860f938e73618::t_75d73cc3d2401b 242,271
+docs/api/update.json
+  s_6860f938e73618::t_c8c82708055cee 4-5,7-8
+docs/llms.txt
+  s_6860f938e73618::t_4cca3b33e35107 1
+scripts/deploy_cf.sh
+  s_6860f938e73618::t_27cbdf175fcdca 47,99
+scripts/promo-art.md
+  s_4ea04a3525f2ba::t_769ccbcf43c771 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "edbf88280bf263927080a439d6c34edf37aed4e1",
+  "prompts": {},
+  "sessions": {
+    "s_4ea04a3525f2ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26df9-a8e6-70a2-9168-719c199909d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_6860f938e73618": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "5cd71ddb-a7a9-4b70-a0ad-a80767cfa44d",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_fe94d916fd3395": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26dfb-5e0b-77a2-8246-599b91f7205b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
