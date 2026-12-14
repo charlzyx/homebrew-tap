@@ -1,0 +1,19 @@
+docs/api/update.json
+  s_d3dbcc69969cbc::t_384d23db6e13f9 4,7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "15fd398ca89d1aa50ead5bee3707c959aeefd2ac",
+  "prompts": {},
+  "sessions": {
+    "s_d3dbcc69969cbc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "0ad7ebae-2db5-4dd1-be20-66ee2c8c3479",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
