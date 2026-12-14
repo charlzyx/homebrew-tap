@@ -1,0 +1,39 @@
+Sources/BarCenter/Views/ClipboardSplitView.swift
+  s_e74a832679d4bf::t_bd230e9d95490d 576-583,587-589,857-867
+Sources/BarCenter/Views/LauncherPanelView.swift
+  s_194246ca7deef5::t_cb754dcb508df1 739-749,778-781,827-828,833-859,1057-1066
+Sources/BarCenter/Views/SettingsDetailPagesView.swift
+  s_194246ca7deef5::t_ae8bcbc7859f39 702-710
+Sources/BarCenterVerify/main.swift
+  s_194246ca7deef5::t_9da6e4b1a0425d 3956-4068
+cloudflare-worker/README.md
+  s_194246ca7deef5::t_f95202b037bdab 41,113-114,134-142
+cloudflare-worker/src/admin-ui.js
+  s_194246ca7deef5::t_957eb8616bd106 193-195,205-224,440,463-473,1492-1600,1679-1691,1719-1734,1751,1829-1905,2264-2272,2314,2327-2330,2364-2375,2759,2899-2900,3554-3956,3958,3976-3979,3981,3992,4021-4026,4093-4126,4151,4159-4162,4164,4172-4173,4187-4188,4194-4201,4255,4278,4285
+cloudflare-worker/test.mjs
+  s_194246ca7deef5::t_31d33bab54a8c5 19,38,1123-1376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "1fc59402980d8e98e589bd2bcc08e6de721f4f47",
+  "prompts": {},
+  "sessions": {
+    "s_194246ca7deef5": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "302c9bab-79c2-4445-bcbb-6c7f73098769",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_e74a832679d4bf": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "63c47690-0e81-4e36-87a8-93fdb7451c76",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
