@@ -1,0 +1,107 @@
+Sources/BarCenter/WindowSwitcher/WindowSwitcherCoordinator.swift
+  s_57dd9776c9a7fd::t_a5318658c0b96e 68-73
+  s_d3dbcc69969cbc::t_3900e13a3978f3 1-67,74-702
+Sources/BarCenter/ScreenshotExporter.swift
+  s_57dd9776c9a7fd::t_3d1967f1e1061f 252-310
+  s_4ea04a3525f2ba::t_31f5ed3ab1228d 388,392-393,1051,1056-1057,1065,1071,1073
+Sources/BarCenter/WindowSwitcher/WindowSwitcherOverlayView.swift
+  s_57dd9776c9a7fd::t_326de4a612fc00 13,44
+  s_d3dbcc69969cbc::t_1c58c19bebcd46 1-12,14-43,45-437
+scripts/promo_score.mjs
+  s_b3ba850c37b3b1::t_5c39673f792a83 164-165,200-201,207
+  s_4ea04a3525f2ba::t_03a5460e9e2f5b 1-2,5-6,11-18,21-29,33-44,48-52,56-67,70-89,91-102,105-116,118-120,123-133,137-139,141-143,145-163,166-178,181-196,198-199,202-204,206,208-209,211
+Sources/BarCenter/AppDelegate.swift
+  s_d3dbcc69969cbc::t_d4925d83d83698 17-18,103-110,127,189-190,313-318,390-395,549-562,574,587-609
+Sources/BarCenter/PermissionDragHelper.swift
+  s_4ea04a3525f2ba::t_9a115aad60ee2b 113-115,117-121,134-135,150,152,232-234,238,241-242,246-247,249,252-254,324,326-333,337-338,340,343-344,347,352,354,373-385,388,391,399,402,408,410,413-429,434,437,603-604,607-608,612,618
+Sources/BarCenter/SettingsWindowController.swift
+  s_d3dbcc69969cbc::t_187b215804161d 174
+Sources/BarCenter/SmoothScroll/SmoothScrollService.swift
+  s_4ea04a3525f2ba::t_77021c19517941 1-496
+Sources/BarCenter/ViewModels/ControlCenterViewModel+PowerModules.swift
+  s_4ea04a3525f2ba::t_afedf7e76a7389 1-249
+Sources/BarCenter/ViewModels/ControlCenterViewModel.swift
+  s_d3dbcc69969cbc::t_e8071631ecf1aa 18,28-34,42-50,55-61,275-276,490-493,541-542,1513-1514,1598-1601,1604-1607
+Sources/BarCenter/Views/SettingsDetailPagesView.swift
+  s_d3dbcc69969cbc::t_0b0d8a26f6f32a 527,529,531,540,542-641,686,688-690,760,762-764,797,799-801,823,825-827,928-1443,2169
+Sources/BarCenter/Views/SettingsWindowView.swift
+  s_d3dbcc69969cbc::t_dbe6e797d57308 60-62,136-163,169-170,173,240-246,254-266,570,584,595,653-657,662
+Sources/BarCenter/WindowSwitcher/WindowSwitcherHotkeyTap.swift
+  s_d3dbcc69969cbc::t_0f9ceae6d9f1a6 1-263
+Sources/BarCenterCore/License/ProFeaturePolicy.swift
+  s_4ea04a3525f2ba::t_a86c8b1033a08b 16-17,176-198
+Sources/BarCenterCore/Localization/AppLocalization.swift
+  s_4ea04a3525f2ba::t_d3ee2becabafbc 393-419,1352-1361,1968-2160
+Sources/BarCenterCore/Models/MenuBarModels.swift
+  s_4ea04a3525f2ba::t_53af64eab7e5eb 177-178,236-237,272-273,311-312,353-354
+Sources/BarCenterCore/SmoothScroll/SmoothScrollModels.swift
+  s_4ea04a3525f2ba::t_3e993fc090e4a1 1-191
+Sources/BarCenterCore/SmoothScroll/SmoothScrollPhysics.swift
+  s_4ea04a3525f2ba::t_83fad17690723c 1-198
+Sources/BarCenterCore/WindowSwitcher/WindowSwitcherModels.swift
+  s_d3dbcc69969cbc::t_76204cb7bfd72a 1-302
+Sources/BarCenterVerify/main.swift
+  s_4ea04a3525f2ba::t_d8e8832584379f 1366,3134-3135,3144,3236-3456
+docs/api/update.json
+  s_4ea04a3525f2ba::t_63c19087bc7bd0 2-8
+docs/assets/promo-en.vtt
+  s_4ea04a3525f2ba::t_c10f22e6b08dc3 1-49
+docs/assets/promo-zh.vtt
+  s_4ea04a3525f2ba::t_58f326501bc822 1-48
+docs/index.html
+  s_4ea04a3525f2ba::t_5c93c3e3eec087 1-2,4-11,13-23,25-26,29-55,57-61,65-76,78,80-91,93,95-104,106,108-111,113-125,128-133,137-158,161-169,171-178,181-222,226-233,235-246
+docs/site.css
+  s_4ea04a3525f2ba::t_e44fefcd62fe16 1-303
+docs/site.js
+  s_4ea04a3525f2ba::t_8c593c5fdcde44 1-287
+scripts/build_app.sh
+  s_4ea04a3525f2ba::t_d56be311f5dcfb 127
+scripts/deploy_cf.sh
+  s_4ea04a3525f2ba::t_04f11fc32f0459 5,47,114-117
+scripts/export_web.sh
+  s_4ea04a3525f2ba::t_6e5a43b637bb1c 1-14
+scripts/render_promo.sh
+  s_4ea04a3525f2ba::t_03930d2e73aed2 2,8-10,16-18,20-21
+scripts/render_promo.swift
+  s_4ea04a3525f2ba::t_152912d0f2dc46 7,11,28-30,116,186,188,206,212,223,232-233,258,294,316,330-333,335-347,349-350,353-370,372-374,376-378,380-385,387-388,390-403,405-408,410-419,421-425,427-436,438-443,445-457,459-462,464-465,467-479,481-482,484-485,487-508,522-524,590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "1d139ad51005c2500496b4ae0169077e6181eb10",
+  "prompts": {},
+  "sessions": {
+    "s_4ea04a3525f2ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26df9-a8e6-70a2-9168-719c199909d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_57dd9776c9a7fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-9d41-7ee3-acec-2e1ebfee4e64",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_b3ba850c37b3b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27281-aba9-77b1-ab57-baf8f0b47f77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_d3dbcc69969cbc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "0ad7ebae-2db5-4dd1-be20-66ee2c8c3479",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
