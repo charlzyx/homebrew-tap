@@ -1,0 +1,19 @@
+docs/index.html
+  s_e74a832679d4bf::t_81c51e7ddb1ab2 146,390-399
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "78eaaac81f4105e4ceca1902b331fd146ecd0bd5",
+  "prompts": {},
+  "sessions": {
+    "s_e74a832679d4bf": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "63c47690-0e81-4e36-87a8-93fdb7451c76",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
