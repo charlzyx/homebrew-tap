@@ -1,0 +1,65 @@
+Sources/BarCenter/Snip/ScreenRecordingUI.swift
+  s_0ea179993392c4::t_adb3f2b10ac498 259-267,277-279,281,335-342,354,360-368,373-374,377,387-390,395-398,400-402,421-426,432-466,470-472,477-478,686,715,720-737,1045-1048,1557-1562,1607-1608,1615,1640,1652-1653,1656-1670,1673-1678,1681-1683,1696-1701,1753,1759-1772,1795,1811,1818-1819,1832-1833,1884-1886,1888-1889,1917,1930-1934,1939-1946,2003,2038-2042,2116,2133-2135,2142,2153-2181,2340,2347,2359,2374
+Sources/BarCenter/Snip/SnipOCRPopover.swift
+  s_c29e708ab23689::t_a21f01a2e5ad3e 233,246,282,299-300,309-310,313,317-318,326,329,335,337-344,346,359
+Sources/BarCenter/Views/SettingsCommandsPageView.swift
+  s_0ea179993392c4::t_af37059a3d2dbd 177,345,624,770
+Sources/BarCenter/Views/SettingsDetailPagesView.swift
+  s_0ea179993392c4::t_f00e8ca53a2407 392,432,732,1214,1312,2239,2242,2244-2245,2247
+Sources/BarCenterCore/Localization/AppLocalization.swift
+  s_0ea179993392c4::t_9a70d9d9f82555 830-856,859-866,869-876,955-967,1512-1535,1542,1548,1551,1560,1563,1566,1635,1641,1644,2045
+Sources/BarCenterCore/Snip/ScreenRecorderService.swift
+  s_0ea179993392c4::t_8809cce6a6a27d 162-275,278,286,293,351-353,569-587,592,595,603-655,763-765,794,827-828,836-838,859-862,895,899-901,905-916,919,926-956
+Sources/BarCenterCore/Snip/SnipOCRService.swift
+  s_0ea179993392c4::t_f0fa063ee5a043 5-90,92-93,95-100,102,105-106,108,111-113,117-119,121-188,190,192-197
+Sources/BarCenterVerify/main.swift
+  s_0ea179993392c4::t_ee1fd4b5aea798 1192-1196,1212-1215,1222-1224,4079-4252
+cloudflare-worker/src/admin-ui.js
+  s_0ea179993392c4::t_7d8092645332fb 1813-1816,2359,2362,2556,3312-3313,3322,3339
+cloudflare-worker/src/license.js
+  s_0ea179993392c4::t_daae44c25f5ae8 237,244,248-249,270-271,277-278,476
+cloudflare-worker/test.mjs
+  s_0ea179993392c4::t_89b86a2713e253 17,261-273
+docs/api/update.json
+  s_5ebee1f92820f1::t_d95f4cdac24427 2-8
+docs/index.html
+  s_5ebee1f92820f1::t_1aefb5a3508c1a 42,44,146-147,178,198,241,249,360,368,371-390,392,410-411,414,417,447
+docs/site.css
+  s_0ea179993392c4::t_ed39017837000c 36,59,75-77,185-207,343-344,361-366,380
+docs/site.js
+  s_0ea179993392c4::t_4cd8c3e144377d 268-280,285,295
+docs/zh/index.html
+  s_5ebee1f92820f1::t_01892d2281ba17 42,44,78,81,89,97,127-128,159,179,222,230,341,349,352-371,373,391-392,395,398,428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "a1dc9047caa5c895cf90bfd3942e1a18ed86c96f",
+  "prompts": {},
+  "sessions": {
+    "s_0ea179993392c4": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "cd2f3c4a-6b8f-4a27-919f-d089121396c3",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_5ebee1f92820f1": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "22ae9ed8-96e0-4f74-a37b-d8e1c73f0013",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_c29e708ab23689": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c51d4b89-81a9-4646-9a94-13c13f291cc3",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
