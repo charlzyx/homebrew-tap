@@ -1,0 +1,61 @@
+Sources/BarCenter/Notes/NativeMarkdownEditorView.swift
+  s_e907f3b222efdc::t_761e2824a23dd3 99,176-181,210,263,335-338,526,869,880-890,893-904,906,1102-1106,1130,1138-1139,1143,1214-1219,1499-1502,1936-1940,1958-1961,2110,2298,2660,2691,3059,3096,3110-3188
+Sources/BarCenter/Snip/ScreenRecordingUI.swift
+  s_5ebee1f92820f1::t_b3fb0215beeef7 286-288,301-302,1080,1851-1854,2200,2205,2216-2245,2274-2276,2316,2338,2391,2396,2409,2414,2418,2440,2443,2446,2448-2453,2504-2505,2508
+Sources/BarCenter/Views/ClipboardSplitView.swift
+  s_e907f3b222efdc::t_4c5e01e3ba6b1e 102-103,106,109,113,117,144,149,151-153,188-189,192,195,199,203,226,263,289-290,292,319,533,566-574,576-580,655,739,757-761,810,823,851,856-860,905-1301
+Sources/BarCenterCore/Clipboard/ClipboardEdgeAutoScrollLogic.swift
+  s_e907f3b222efdc::t_575936892e7fe5 1-241
+Sources/BarCenterCore/Notes/MarkdownFormattingEngine.swift
+  s_e907f3b222efdc::t_d112a798ab2c59 189,191-193,705,808-810,812-814,832-834,836-838,1136,1138-1139,1141-1146,1149,1288,1291-1300,1304-1316,1350-1355,1385,1387-1388,1391,1422
+Sources/BarCenterCore/Notes/MarkdownPasteDetector.swift
+  s_e907f3b222efdc::t_daa009bcbe4d84 1-121
+Sources/BarCenterVerify/main.swift
+  s_e907f3b222efdc::t_2abfe910220bb7 4283-4685
+docs/api/update.json
+  s_5ebee1f92820f1::t_99f9eee30ce50b 2-8
+docs/index.html
+  s_5ebee1f92820f1::t_f6184682a7d13d 42,44,146-147,158,183,198,358,378,382,396
+docs/llms.txt
+  s_03b60bf7a1aa51::t_25b3efbc296687 82,84-95,134-139,143-144
+docs/site.css
+  s_e907f3b222efdc::t_0139d292c74619 10,185-190
+docs/site.js
+  s_e907f3b222efdc::t_4e791c891122ae 210-228
+docs/zh/index.html
+  s_5ebee1f92820f1::t_b1a532349c3236 42,44,127-128,139,164,179,339,359,363,377
+scripts/build_seo_en.mjs
+  s_e907f3b222efdc::t_3c9d19207db59c 310-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "014a0fb605b1a76739b77623a91a0e6d70c4b214",
+  "prompts": {},
+  "sessions": {
+    "s_03b60bf7a1aa51": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "d21d659d-b66d-4019-abc4-f67f707137d2",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_5ebee1f92820f1": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "22ae9ed8-96e0-4f74-a37b-d8e1c73f0013",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_e907f3b222efdc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "baed5422-cfa4-4442-9e01-95c6c3f9d71d",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
