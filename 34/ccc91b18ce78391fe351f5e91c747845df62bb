@@ -1,0 +1,23 @@
+Sources/BarCenterCore/Localization/AppLocalization.swift
+  s_4ea04a3525f2ba::t_e04efc085d2c82 1969,1972,1975,2062,2065
+docs/api/update.json
+  s_4ea04a3525f2ba::t_e819c20019ab83 4-5,7-8
+scripts/deploy_cf.sh
+  s_4ea04a3525f2ba::t_de56e3bcfdf9cd 47,114-115,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "34ccc91b18ce78391fe351f5e91c747845df62bb",
+  "prompts": {},
+  "sessions": {
+    "s_4ea04a3525f2ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26df9-a8e6-70a2-9168-719c199909d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
