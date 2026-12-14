@@ -1,0 +1,31 @@
+docs/assets/promo-en.vtt
+  s_4ea04a3525f2ba::t_8104842912d933 39-40,42-43
+docs/assets/promo-zh.vtt
+  s_4ea04a3525f2ba::t_a53fd1589c2096 38-39,41-42
+docs/index.html
+  s_4ea04a3525f2ba::t_40b5ddf7653c8e 25-26,43,53-54,71,76,78-96,98-105,112,125,145-156,161,164-166,168,172-194,234-237,248,250-251,254-271
+docs/site.css
+  s_4ea04a3525f2ba::t_928e7fcdcd53e2 36,66,68,71,75,77-88,125-126,145,152-177,211-225,255-256,266-281,289,312-316,329,345
+docs/site.js
+  s_4ea04a3525f2ba::t_00449104f38e1e 5,72,83-84,87,99,171-174,176-181,185,188-189,192-195,251
+scripts/render_promo.sh
+  s_4ea04a3525f2ba::t_5a4915e70e374f 17,20-21
+scripts/render_promo.swift
+  s_4ea04a3525f2ba::t_fa1e65ac5a9af6 11,32,488,490-528,537-546
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "1fd30d659527d227685d01dac58979627562158b",
+  "prompts": {},
+  "sessions": {
+    "s_4ea04a3525f2ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26df9-a8e6-70a2-9168-719c199909d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
