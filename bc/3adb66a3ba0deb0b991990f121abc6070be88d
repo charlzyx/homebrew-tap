@@ -1,0 +1,65 @@
+Sources/BarCenter/AppDelegate.swift
+  s_e907f3b222efdc::t_6df4e2ea12d8bf 305-310
+Sources/BarCenter/PermissionDragHelper.swift
+  s_194246ca7deef5::t_3abc7008ffa6c0 572-578
+Sources/BarCenter/Snip/ScreenRecordingUI.swift
+  s_194246ca7deef5::t_998b30ce0e0282 2478-2485
+Sources/BarCenter/Snip/SnipManager.swift
+  s_194246ca7deef5::t_31d12736c60d91 43-44,104,112-123,126-130
+Sources/BarCenter/Snip/SnipScreenCapturer.swift
+  s_194246ca7deef5::t_63b3a7a190b700 100,113,117,119-120,130,149,160-163,171,173-179
+Sources/BarCenter/ViewModels/ControlCenterViewModel.swift
+  s_e907f3b222efdc::t_31bc99593bd79b 286-287,560,1358,1410-1434
+Sources/BarCenter/Views/ControlCenterPanelView.swift
+  s_e907f3b222efdc::t_4d26d5e5f888d2 215-221
+Sources/BarCenter/Views/LauncherPanelView.swift
+  s_e907f3b222efdc::t_953600e976946b 215-220,387-391,600-604
+Sources/BarCenter/Views/SettingsDetailPagesView.swift
+  s_e907f3b222efdc::t_a0268f7327b10a 265-377,393-410,481-482,493-498,518-597,1989-1994
+Sources/BarCenter/Views/SettingsWindowView.swift
+  s_e907f3b222efdc::t_0f2614a06d2280 204-209
+Sources/BarCenterCore/Localization/AppLocalization.swift
+  s_e907f3b222efdc::t_121581f0fbe329 202-203,212-213,225-234
+Sources/BarCenterCore/Models/MenuBarModels.swift
+  s_e907f3b222efdc::t_e700b4515861c4 161,193-207,210,213-215,221-224,243,281,322,364-365
+Sources/BarCenterCore/Snip/ScreenRecorderService.swift
+  s_194246ca7deef5::t_749e2a3106f8f0 162-203
+docs/assets/favicon.svg
+  s_194246ca7deef5::t_9c7276c2ac7dfd 1-13
+docs/index.html
+  s_e74a832679d4bf::t_796367536a66cc 6-7,18-20,25-31,41,43-44,46-48,65-72,78,118,156-157,182,184,186-187,204,209,218-259,285-286,365-374,435,460-462,464,483,495,500-501
+scripts/render_promo.swift
+  s_e907f3b222efdc::t_3f4f6f5bb458b6 29-30,212-214,216,220,222-224,228,234,258-260,262,270,273,279,300-301,306,309,311,356-361,363,367,369,371,377,379,383-384,393,398-401,430-434,438,441,444,462,470-483,485-540,542-543,548,550-553,555-558,560-564,566-573,575,577-578,586-587,603,613-615
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "bc3adb66a3ba0deb0b991990f121abc6070be88d",
+  "prompts": {},
+  "sessions": {
+    "s_194246ca7deef5": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "302c9bab-79c2-4445-bcbb-6c7f73098769",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_e74a832679d4bf": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "63c47690-0e81-4e36-87a8-93fdb7451c76",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_e907f3b222efdc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "baed5422-cfa4-4442-9e01-95c6c3f9d71d",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
