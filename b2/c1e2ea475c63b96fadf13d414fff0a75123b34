@@ -1,0 +1,23 @@
+docs/api/update.json
+  s_5ebee1f92820f1::t_23f50043cadcb8 2-8
+docs/index.html
+  s_5ebee1f92820f1::t_16b9b5a23f71cf 42,44,198
+docs/zh/index.html
+  s_5ebee1f92820f1::t_4909730f69397b 42,44,179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "b2c1e2ea475c63b96fadf13d414fff0a75123b34",
+  "prompts": {},
+  "sessions": {
+    "s_5ebee1f92820f1": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "22ae9ed8-96e0-4f74-a37b-d8e1c73f0013",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
