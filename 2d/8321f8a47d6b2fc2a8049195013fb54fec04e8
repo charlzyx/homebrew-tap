@@ -1,0 +1,105 @@
+Sources/BarCenter/CLI/LiteBarCLI.swift
+  s_d3dbcc69969cbc::t_684889171774f6 21,134-137,198-209,216-231,234-235,239,242,261,264,268,284,289,293,613-645,676,847-952,1988,1994,2002,2015,2047,2056,2068-2097,2100,2107-2108,2113,2118,2125,2255-2256,2258-2261,2298-2304,2309,2317,2332,2344-2345
+Sources/BarCenter/Notes/NativeMarkdownEditorView.swift
+  s_0ea179993392c4::t_e32223df53a525 2901-2905
+Sources/BarCenter/SmoothScroll/SmoothScrollService.swift
+  s_194246ca7deef5::t_ddc81f9ddfd822 24,331,335-338,341-344,351-361
+Sources/BarCenter/Snip/ScreenRecordingUI.swift
+  s_194246ca7deef5::t_52181ab3a7cbc0 1883
+Sources/BarCenter/Snip/SnipManager.swift
+  s_194246ca7deef5::t_82b8785fe282b6 123,137,143
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Clipboard.swift
+  s_0ea179993392c4::t_1883e20512e9af 10-12,14-16
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Launcher.swift
+  s_a7d9e39e3de2f9::t_1c5858ff579769 361
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Notes.swift
+  s_a7d9e39e3de2f9::t_7cacad0fa79b80 40,170
+Sources/BarCenter/ViewModels/ControlCenterViewModel+PowerModules.swift
+  s_a7d9e39e3de2f9::t_5765c82d45450d 70,248,251-266
+Sources/BarCenter/ViewModels/ControlCenterViewModel+Shortcuts.swift
+  s_0ea179993392c4::t_348fdd97b6ccb1 20,51,96,111,123,136
+Sources/BarCenter/ViewModels/ControlCenterViewModel.swift
+  s_a7d9e39e3de2f9::t_667d56159b1cf8 303-306,580-581,605-607,1298,1361,1419-1481,1591
+Sources/BarCenterCore/HotKey/GlobalHotKeyManager.swift
+  s_0ea179993392c4::t_bc998d80b3e1c9 21-28
+Sources/BarCenterCore/HotKey/HotKeyCombo.swift
+  s_0ea179993392c4::t_0d27fc9e5548de 51-52,54,58
+Sources/BarCenterCore/Updater/AppUpdateService.swift
+  s_0ea179993392c4::t_5d2f3b03d4721e 210-211,213-263,265-266
+cloudflare-worker/README.md
+  s_0ea179993392c4::t_d6277a5d559f0f 1,3-5,14,22,28-60,62-70,73-93,96-144,147-156
+cloudflare-worker/schema.sql
+  s_0ea179993392c4::t_92f4f229620c3f 1,41-88
+cloudflare-worker/src/admin-ui.js
+  s_0ea179993392c4::t_d6c06fc3d6dd61 1-3557
+cloudflare-worker/src/admin.js
+  s_0ea179993392c4::t_2f926cc5277edc 1-1633
+cloudflare-worker/src/index.js
+  s_194246ca7deef5::t_7bdb0ec203a19d 19-30,41-46,235-249,254
+cloudflare-worker/src/telemetry.js
+  s_a7d9e39e3de2f9::t_16637fd34328fb 1-369
+cloudflare-worker/test.mjs
+  s_0ea179993392c4::t_faf59a8665054b 3-5,17-18,21-45,140,143-155,182,208,215-247,287-304,306-307,309,313-315,323-342,345-353,370-375,383,389,410-416,444,469,474,480-504,506-664,668-675,677-757,761-791,793-794,796-797,799,803,819-1120,1125
+cloudflare-worker/wrangler.toml
+  s_a7d9e39e3de2f9::t_32ce04c486d961 4,22-29
+docs/api/update.json
+  s_c29e708ab23689::t_0142512aa6adbf 2-8
+docs/index.html
+  s_194246ca7deef5::t_a5ab7877714463 26
+docs/llms.txt
+  s_0ea179993392c4::t_d85e455589c503 3,28,33-46,52,62,85,89,91,126-127
+docs/site.js
+  s_194246ca7deef5::t_cac079fa97ed31 173,181
+scripts/deploy_cf.sh
+  s_0ea179993392c4::t_8e9422577a24b1 5,47,114-117,154-157,162-165
+scripts/render_promo.swift
+  s_a7d9e39e3de2f9::t_52c5500cf81027 360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "2d8321f8a47d6b2fc2a8049195013fb54fec04e8",
+  "prompts": {},
+  "sessions": {
+    "s_0ea179993392c4": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "cd2f3c4a-6b8f-4a27-919f-d089121396c3",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_194246ca7deef5": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "302c9bab-79c2-4445-bcbb-6c7f73098769",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_a7d9e39e3de2f9": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "ff1539fe-901f-499e-b8df-87e5a24e6ec2",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_c29e708ab23689": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c51d4b89-81a9-4646-9a94-13c13f291cc3",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    },
+    "s_d3dbcc69969cbc": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "0ad7ebae-2db5-4dd1-be20-66ee2c8c3479",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "yangxiaochao <yangxiaochao@didiglobal.com>"
+    }
+  }
+}
