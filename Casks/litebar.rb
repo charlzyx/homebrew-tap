@@ -1,6 +1,6 @@
 cask "litebar" do
-  version "1.5.4"
-  sha256 "7a7e084bcf43c932195088c85491c70d0bddd239c2828cd0c6eaf7250b25b3e3"
+  version "1.5.5"
+  sha256 "c7818283be294292384759e3528c8efc127df4a0f3391e0995845c0ede262fbf"
 
   url "https://litebar.litechao.com/releases/LiteBar-v#{version}-macos.zip"
   name "LiteBar"
