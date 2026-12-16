@@ -1,13 +1,14 @@
 cask "litebar" do
-  version "1.6.0"
-  sha256 "a5a2a205a05495ebf3814ca4a69f5402234d7a9121af5eb22bc5ba808c08fbc8"
+  version "1.6.1"
+  sha256 "c3c6415d568321895ac0733b088b2944e8bcda75acb490c4fd1a9717ce68cb7d"
 
   url "https://litebar.litechao.com/releases/LiteBar-v#{version}-macos.zip"
   name "LiteBar"
   desc "Lightweight native macOS menu bar organizer and workspace utility"
   homepage "https://litebar.litechao.com"
 
-  depends_on macos: :sequoia
+  depends_on macos: :sonoma
+  depends_on arch: :arm64
 
   app "LiteBar.app"
   binary "#{appdir}/LiteBar.app/Contents/MacOS/LiteBar", target: "litebar"
