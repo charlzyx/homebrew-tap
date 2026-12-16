@@ -1,6 +1,6 @@
 cask "litebar" do
-  version "1.6.1"
-  sha256 "c3c6415d568321895ac0733b088b2944e8bcda75acb490c4fd1a9717ce68cb7d"
+  version "1.6.2"
+  sha256 "86ac8c9d68eb3cc9238c795afb7f1963292e1ce7376f68aeeddada776cb67a27"
 
   url "https://litebar.litechao.com/releases/LiteBar-v#{version}-macos.zip"
   name "LiteBar"
@@ -15,7 +15,7 @@ cask "litebar" do
 
   postflight do
     system_command "/usr/bin/xattr",
-                   args:         ["-cr", "#{appdir}/LiteBar.app"],
+                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/LiteBar.app"],
                    must_succeed: false
   end
 
