@@ -1,6 +1,6 @@
 cask "litebar" do
-  version "1.6.8"
-  sha256 "bf10b1889e0ea4c4fdfdccdccef43046a93008e2489c80211e6f141700d00139"
+  version "1.7.0"
+  sha256 "3b1b78aeba51d4fb0bb92baa841e55a54f3bec55d02315fa40a3881ccfd67c96"
 
   url "https://litebar.litechao.com/releases/LiteBar-v#{version}-macos.zip"
   name "LiteBar"
@@ -12,12 +12,6 @@ cask "litebar" do
 
   app "LiteBar.app"
   binary "#{appdir}/LiteBar.app/Contents/MacOS/LiteBar", target: "litebar"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/LiteBar.app"],
-                   must_succeed: false
-  end
 
   zap trash: [
     "~/Library/Application Support/LiteBar",
