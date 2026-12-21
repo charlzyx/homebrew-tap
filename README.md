@@ -48,3 +48,11 @@ brew install --cask tokbar
 
 Found a bug or have a feature request for LiteBar or TokBar?
 Open an issue at [github.com/charlzyx/homebrew-tap/issues](https://github.com/charlzyx/homebrew-tap/issues).
+
+### OtpBar
+
+```bash
+brew install --cask charlzyx/tap/otpbar
+```
+
+Homepage: https://otpbar.litechao.com
