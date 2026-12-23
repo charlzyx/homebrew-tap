@@ -1,6 +1,6 @@
 cask "tokbar" do
-  version "0.3.0"
-  sha256 "c5915e416668a8f7c3f1f372ba5786b3359c002ebb64b18b04f956b6b7e23f85"
+  version "0.3.1"
+  sha256 "8c1364620c6551447832daa86786d2a074fddfcebc4b3ad8b560834a2d84d4df"
 
   url "https://github.com/charlzyx/tokbar/releases/download/v#{version}/tokbar-#{version}.dmg"
   name "TokBar"
