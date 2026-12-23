@@ -1,11 +1,18 @@
 cask "litebar" do
-  version "1.7.1"
-  sha256 "62996c7298ca70dd032dc95ff157cd8a15b82af7df051b7d675e0a1de61f97bb"
+  version "1.9.1"
+  sha256 "5957f0f58487488a7d9a434ca30581c4b95a3053aa44d967a5c721b13f3ae44a"
 
   url "https://litebar.litechao.com/releases/LiteBar-v#{version}-macos.zip"
   name "LiteBar"
   desc "Lightweight native macOS menu bar organizer and workspace utility"
   homepage "https://litebar.litechao.com"
+
+  livecheck do
+    url "https://litebar.litechao.com/api/update.json"
+    strategy :json do |json|
+      json["version"]
+    end
+  end
 
   depends_on macos: :sonoma
   depends_on arch: :arm64
