@@ -1,58 +1,62 @@
 # charlzyx/homebrew-tap
 
-Official Homebrew Tap for lightweight, pure-native macOS utilities (**LiteBar** & **TokBar**).
+Official Homebrew Tap for lightweight, pure-native macOS utilities (**PopLeap**, **TokBar**, & **OtpBar**).
+
+> **Brand Upgrade:** LiteBar has been upgraded and renamed to **[PopLeap](https://popleap.app/)** (Apple notarized, v1.0.0). Both `popleap/tap/popleap` and `charlzyx/tap/popleap` install PopLeap; existing LiteBar settings and licenses migrate automatically.
 
 ## Quick Install
 
 ```bash
-# LiteBar · 刘白 — Native macOS 15+ dropdown menu bar organizer & productivity suite (4.3MB, pure Swift)
-brew install --cask charlzyx/tap/litebar
+# PopLeap — A dozen Mac apps, built as one (native Swift & AppKit, macOS 14+ Apple Silicon)
+brew install --cask popleap/tap/popleap
+# or via this tap:
+brew install --cask charlzyx/tap/popleap
 
-# TokBar — Native macOS menu bar token monitor & Cmd+K session search for 15 AI coding agents
+# TokBar — Native macOS menu bar token monitor & Cmd+K session search for AI coding agents
 brew install --cask charlzyx/tap/tokbar
+
+# OtpBar — Pure-local macOS menu bar & CLI 2FA / Email OTP utility
+brew install --cask charlzyx/tap/otpbar
 ```
 
 Or tap once:
 
 ```bash
 brew tap charlzyx/tap
-brew install --cask litebar
+brew install --cask popleap
 brew install --cask tokbar
+brew install --cask otpbar
 ```
 
-## LiteBar · 刘白
+## PopLeap (formerly LiteBar)
 
-> **Give your Mac menu bar space.** Pure Swift & AppKit (zero WebView) for Apple Silicon (`macOS 15 Sequoia` & `macOS 26+ Liquid Glass`).
+> **A dozen Mac apps, built as one.** Pure Swift & AppKit (zero WebView, Apple notarized) for Apple Silicon (`macOS 14+`). Turn on only what you use; unused modules consume zero background overhead.
 
-[![LiteBar Preview](https://litebar.litechao.com/assets/og-cover-en.png)](https://litebar.litechao.com/)
+[![PopLeap Preview](https://popleap.app/popleap/assets/web/og-home-en.png)](https://popleap.app/)
 
-- **Dropdown Menu Bar Organizer** — Keep essential icons visible and tuck the rest into a notch-friendly dropdown panel without losing native app menus.
-- **Leader Key Command Mode** — SpaceVim-style single-letter commands (`22+` built-in & system actions) with zero default global shortcut conflicts.
-- **Clipboard History & 4-Column Image Gallery** — Direct paste, visual browsing (`⌘2`), desktop pins (`⌘D`), and on-device Apple Vision offline OCR.
-- **Retina Screenshots, Desktop Pins & 60fps Hardware Recording** — Window/region/display capture with lossless trim & native GIF export.
-- **Option-Tab Window Switcher & Smooth Reverse Mouse Scroll** — Live window thumbnails with `HJKL`, plus independent wheel smoothing/reversal for external mice (leaves trackpad untouched).
-- **AI-Ready CLI (`litebar --llm`)** — JSON-first CLI (`--json`) built for Claude Code, Codex, and shell automation.
+- **Menu Bar Organizer & App Launcher** — Tuck extra icons into a clean dropdown panel and jump straight to any app with a couple of letters.
+- **Leader Key Command Mode** — Single-letter SpaceVim-style commands without global shortcut conflicts.
+- **Smart Capture, Callouts, Pins & 60fps Recording** — Snap cleanly to UI elements with Space, annotate with callouts, pin to desktop, or record at 60fps and trim to MP4/GIF.
+- **File Shelf & Clipboard History** — Drag-and-shake to summon a floating file shelf for batch moves or instant ZIPs; searchable clipboard history with automatic password skipping.
+- **Option-Tab Window Switcher & Smooth Mouse Scrolling** — Live window thumbnails plus independent external mouse wheel smoothing and direction reversal (leaves trackpad untouched).
+- **Local-First Quick Notes & AI-Ready CLI (`popleap --llm`)** — Markdown notes synced to a local folder, plus a JSON-first CLI (`--json`) for Claude Code, Codex, and shell automation.
 
-- Website: [litebar.litechao.com](https://litebar.litechao.com/) ([中文官网](https://litebar.litechao.com/zh/))
-- CLI & Agent Docs: [llms.txt](https://litebar.litechao.com/llms.txt)
-- Free early-access Pro codes available on the homepage (up to 3 Macs per code).
+- Website: [popleap.app](https://popleap.app/) ([中文官网](https://popleap.app/zh/))
+- Official Tap: [popleap/homebrew-tap](https://github.com/popleap/homebrew-tap)
+- Free Local Browser Tools: [popleap.app/tools](https://popleap.app/tools/) (Screenshot Redactor, MOV to GIF, Mouse Polling Rate & Scroll Bounce Test)
+- CLI & Agent Docs: [llms.txt](https://popleap.app/llms.txt)
+- Pricing: 14-day full free trial (no card required), one-time lifetime license (up to 5 Macs, no subscriptions).
 
 ## Available Casks
 
 | Cask | Description | Homepage |
 | --- | --- | --- |
-| `litebar` | Native Swift macOS 15+ dropdown menu bar manager, Leader Key command mode, clipboard gallery & offline OCR, screenshot pins, 60fps recorder, window switcher, smooth mouse scroll & AI CLI | [litebar.litechao.com](https://litebar.litechao.com) |
-| `tokbar` | Native macOS menu bar token monitor & Cmd+K session search for 15 AI coding clients | [tokbar.pages.dev](https://tokbar.pages.dev) |
+| `popleap` | Native Swift macOS toolkit: menu bar organizer, smart capture & 60fps recording, clipboard history, drag-to-shake file shelf, quick notes, Leader Key commands, window switcher, smooth mouse scroll & CLI | [popleap.app](https://popleap.app/) |
+| `tokbar` | Native macOS menu bar token monitor & Cmd+K session search for AI coding clients | [tokbar.pages.dev](https://tokbar.pages.dev) |
+| `otpbar` | Pure-local macOS menu bar & CLI for 2FA TOTP and Email OTP | [otpbar.litechao.com](https://otpbar.litechao.com) |
+| `litebar` | *(Legacy)* Renamed to `popleap` — install `popleap` instead | [popleap.app](https://popleap.app/) |
 
 ## Feedback & Issues
 
-Found a bug or have a feature request for LiteBar or TokBar?
-Open an issue at [github.com/charlzyx/homebrew-tap/issues](https://github.com/charlzyx/homebrew-tap/issues).
-
-### OtpBar
-
-```bash
-brew install --cask charlzyx/tap/otpbar
-```
-
-Homepage: https://otpbar.litechao.com
+- PopLeap bugs & feature requests: [github.com/popleap/popleap/issues](https://github.com/popleap/popleap/issues)
+- Other casks in this tap: [github.com/charlzyx/homebrew-tap/issues](https://github.com/charlzyx/homebrew-tap/issues)
